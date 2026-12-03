@@ -3413,6 +3413,40 @@ const works = [
         "viewCount": 0,
         "downloadCount": 0,
         "favorite": false
+    },
+    {
+        "id": 98,
+        "workNo": "PL-000098",
+        "title": "言葉とイラストのマッチング　6",
+        "category": [
+            "幼児向け",
+            "シニア・リハビリ"
+        ],
+        "fixedTags": [
+            "失語症",
+            "高次脳機能障害"
+        ],
+        "freeTags": [
+            "ひらがな",
+            "言葉"
+        ],
+        "series": [],
+        "level": 1,
+        "age": "",
+        "size": "A4",
+        "tools": [],
+        "description": "失語症向けのプリントですが高次脳機能障害の方にもご利用いただけるかと思います。\r\n幼児や大人もご利用ください。\r\n下部に答えも載っています。",
+        "thumbnail": "assets/images/thumbnail/言葉とイラストのマッチング_6_1796269980573.jpg",
+        "pdf": "assets/pdf/言葉とイラストのマッチング_6_1796269980573.pdf",
+        "isNew": true,
+        "recommend": false,
+        "publishDate": "2026-12-03",
+        "updateDate": "2026-12-03",
+        "etsy": "",
+        "related": [],
+        "viewCount": 0,
+        "downloadCount": 0,
+        "favorite": false
     }
 ];
 
